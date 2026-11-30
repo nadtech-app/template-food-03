@@ -1,29 +1,3 @@
-@import "tailwindcss";
-
-@theme {
-  --font-sans: "Be Vietnam Pro", sans-serif;
-  --font-display: "Playfair Display", serif;
-  --color-brand: #232960;
-  --color-gold: #c5a66e;
-  --color-ink: #252525;
-}
-
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--color-ink); background: #fff; font: 400 15px/1.7 var(--font-sans); }
-a { color: inherit; text-decoration: none; }
-img, video { max-width: 100%; }
-.site-header { height: 96px; width: 100%; padding: 12px clamp(16px,4vw,64px); display:flex; align-items:center; justify-content:space-between; gap:24px; background:#fff; position:relative; z-index:5; border-bottom:1px solid #eee; }
-.brand { width:92px; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); }.brand img { width:100%; height:68px; object-fit:contain; }
-.desktop-menu { position:relative; color:var(--color-brand); }.desktop-menu summary { display:flex; align-items:center; gap:8px; list-style:none; cursor:pointer; text-transform:uppercase; font-size:12px; font-weight:600; }.desktop-menu summary::-webkit-details-marker {display:none}.desktop-menu nav { position:absolute; top:42px; left:0; width:250px; padding:12px; display:grid; gap:2px; background:#fff; box-shadow:0 8px 30px #0002; }.desktop-menu nav a { padding:10px; }.desktop-menu a:hover,.site-footer a:hover { color:var(--color-gold); }.header-actions { display:flex; gap:10px; margin-left:auto; }
-.reserve { border:1px solid var(--color-gold); border-radius:99px; color:var(--color-brand); padding:9px 20px; white-space:nowrap; font-size:12px; text-transform:uppercase; }
-.mobile-nav { display:none; position:relative; }.mobile-nav summary { list-style:none; cursor:pointer; }.mobile-nav summary::-webkit-details-marker {display:none}.mobile-nav nav { position:absolute; right:0; top:45px; width:240px; display:grid; padding:12px; gap:2px; background:#fff; box-shadow:0 8px 30px #0002; }.mobile-nav nav a { padding:10px; }
-.home-hero { min-height:min(680px,75vw); height:calc(100svh - 96px); position:relative; display:grid; place-items:center; overflow:hidden; background:#171717; color:white; text-align:center; }.home-hero::after { content:""; position:absolute; inset:0; background:#0005; }.home-hero video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }.home-hero>div { z-index:1; padding:24px; }.home-hero span { letter-spacing:.24em; font-size:13px; }.home-hero h1 { max-width:900px; margin:18px auto; font:500 clamp(38px,6vw,78px)/1.15 var(--font-display); }
-.content-section { padding:clamp(48px,7vw,100px) 24px; }.content-section:nth-of-type(even) { background:#f6f4f0; }.section-inner { max-width:1200px; margin:auto; }.section-inner h2,.page-hero h1 { color:var(--color-brand); font:500 clamp(30px,4vw,54px)/1.2 var(--font-display); }.section-inner h2 { max-width:900px; margin:0 auto 24px; text-align:center; }.section-inner>p { max-width:850px; margin:0 auto 18px; text-align:center; font-size:17px; }.image-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:34px; }.image-grid img { width:100%; height:260px; object-fit:cover; border-radius:10px; }.cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; margin-top:32px; }.card { background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 8px 24px #23296012; }.card img { width:100%; aspect-ratio:1.45; object-fit:cover; }.card h3,.card p { margin:12px 16px; }.card h3 { color:var(--color-brand); font:500 22px/1.3 var(--font-display); }.card p { font-size:13px; }.text-link { display:inline-block; margin:12px; color:var(--color-brand); border-bottom:1px solid var(--color-gold); }
-.page-hero { padding:90px 24px; text-align:center; background:#f3f0ea; }.page-hero h1 { margin:0 auto 12px; max-width:1000px; }.page-hero p { color:#777; }.article-body { max-width:900px; margin:64px auto; padding:0 24px; }.article-excerpt { font-size:20px; font-weight:600; color:var(--color-brand); }.rich-content { line-height:1.8; }.rich-content h2,.rich-content h3 { color:var(--color-brand); font-family:var(--font-display); }.rich-content img,.article-body>img { display:block; height:auto; margin:28px auto; border-radius:10px; }.empty-state { text-align:center; padding:70px 20px; color:#777; }
-.site-footer { background:var(--color-brand); color:white; padding:56px clamp(20px,6vw,90px); display:grid; grid-template-columns:2fr 1fr 1fr; gap:40px; }.site-footer>div { display:flex; flex-direction:column; align-items:flex-start; gap:10px; }.site-footer img { width:120px; height:90px; object-fit:contain; }.site-footer h3 { color:#d8c294; text-transform:uppercase; font-size:14px; }.site-footer p,.site-footer a { font-size:14px; }
-@media(max-width:1000px){.brand{width:72px}.reserve{padding:8px 12px}.site-header{gap:12px}}
-@media(max-width:760px){.site-header{height:76px}.desktop-menu{display:none}.mobile-nav{display:block;margin-right:auto}.header-actions{margin-left:auto}.brand img{height:54px}.home-hero{height:76svh;min-height:520px}.image-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.image-grid img{height:190px}.cards{grid-template-columns:1fr}.site-footer{grid-template-columns:1fr 1fr;gap:26px}.site-footer>div:first-child{grid-column:1/-1}.page-hero{padding:58px 20px}}
-@media(max-width:420px){.header-actions .reserve:first-child{display:none}.reserve{font-size:10px;padding:7px 10px}.content-section{padding:44px 16px}.image-grid img{height:150px}.site-footer{grid-template-columns:1fr}.site-footer>div:first-child{grid-column:auto}}
-
-.contact-wrap { padding:0 24px 70px; }.contact-form { max-width:760px; margin:0 auto; padding:32px; background:#f6f4f0; border-radius:14px; display:grid; gap:16px; }.contact-form h2 { margin:0 0 8px; color:var(--color-brand); font:500 32px var(--font-display); }.contact-form label { display:grid; gap:6px; font-size:14px; }.contact-form input,.contact-form textarea { width:100%; padding:12px 14px; border:1px solid #d8d5ce; border-radius:6px; background:white; font:inherit; }.contact-form button { justify-self:start; border:0; border-radius:99px; background:var(--color-brand); color:white; padding:12px 28px; font:inherit; cursor:pointer; }
+/* No preflight: the cloned theme CSS (public/site) owns base styles. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);

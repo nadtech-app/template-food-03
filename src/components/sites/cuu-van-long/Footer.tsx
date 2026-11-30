@@ -1,3 +1,0 @@
-import Link from 'next/link';
-import site from '@/data/site.json';
-export default function Footer() { return <footer className="site-footer"><div><img src={site.logo} alt={site.name} /><p>Buffet Premium · Hành trình khám phá tinh hoa ẩm thực Á – Âu.</p></div><div><h3>Khám phá</h3><Link href="/he-thong-cuu-van-long/">Hệ thống nhà hàng</Link><Link href="/menu-buffet-cuu-van-long/">Thực đơn</Link><Link href="/bang-gia/">Bảng giá</Link><Link href="/tin-tuc-su-kien/">Tin tức & sự kiện</Link></div><div><h3>Liên hệ</h3><Link href="/lien-he/">Đặt bàn và góp ý</Link><a href={`tel:${site.contact.phone}`}>{site.contact.phone}</a><a href={site.footerCredit}>Design &amp; development by NAD</a></div></footer> }
