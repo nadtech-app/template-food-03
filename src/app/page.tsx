@@ -1,9 +1,3 @@
-export default function Home() {
-  return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
-  );
-}
+import { findPage } from '@/lib/data';
+import { RegularPage } from '@/components/sites/cuu-van-long/Content';
+export default function Home() { const page=findPage(''); return page ? <RegularPage page={page}/> : null; }

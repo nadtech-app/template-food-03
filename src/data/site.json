@@ -1,0 +1,16 @@
+{
+  "name": "Cửu Vân Long",
+  "logo": "/images/2026-10-logo-premium-cvl4-1-1-2.webp",
+  "navigation": [
+    { "label": "Trang chủ", "href": "/" },
+    { "label": "Về chúng tôi", "href": "/cau-chuyen-thuong-hieu/" },
+    { "label": "Hệ thống", "href": "/he-thong-cuu-van-long/" },
+    { "label": "Thực đơn", "href": "/menu-buffet-cuu-van-long/" },
+    { "label": "Bảng giá", "href": "/bang-gia/" },
+    { "label": "Tin tức", "href": "/tin-tuc-su-kien/" },
+    { "label": "Thư viện", "href": "/thu-vien-hinh-anh/" },
+    { "label": "Liên hệ", "href": "/lien-he/" }
+  ],
+  "contact": { "phone": "0859.571.638", "email": "nad.duyna@gmail.com" },
+  "footerCredit": "https://nadtech.app/"
+}
