@@ -2,8 +2,8 @@
     --main-cl: #212861;
     --sub-cl: #FFF0D8;
     --container-w: 90.625rem;
-    --font-title: 'Romie';
-    --font-body: 'SVN-Gilroy';
+    --font-title: 'Playfair Display', serif;
+    --font-body: 'Lora', serif;
 }
 body::-webkit-scrollbar-track {
     -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
